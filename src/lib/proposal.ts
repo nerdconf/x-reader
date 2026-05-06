@@ -12,8 +12,7 @@ export type ProposalResponse = {
 export const DEFAULT_PROPOSAL_TITLE = 'Proposal Draft';
 export const DEFAULT_PROPOSAL_SLUG = 'proposal-draft';
 export const NERDCONF_PROFILE_URL = 'https://x.com/nerdconf_ar';
-export const NERDCONF_PROFILE_IMAGE =
-  'https://pbs.twimg.com/profile_images/1969167638963142656/LavpBww0_400x400.jpg';
+export const NERDCONF_PROFILE_IMAGE = '/nerdconf-profile.svg';
 
 export function slugify(value: string) {
   return value

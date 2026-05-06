@@ -3,7 +3,7 @@ import type {ProposalSnapshot} from './proposals.js';
 
 type IconName = 'message' | 'repeat' | 'heart' | 'chart' | 'bookmark' | 'download' | 'expand';
 type ToneName = 'blue' | 'green' | 'pink' | 'muted';
-export const PROPOSAL_PAGE_TEMPLATE_VERSION = '2026-05-07-collapsible-h2-v1';
+export const PROPOSAL_PAGE_TEMPLATE_VERSION = '2026-05-07-local-profile-avatar-v1';
 
 function escapeHtml(value: string) {
   return value
