@@ -419,20 +419,20 @@ export default function PublicProposalView({
               <span>Exclusive View</span>
             </div>
 
-            <div className="flex items-center justify-between py-3 border-y border-gray-800 mb-4 text-[#71767b]">
-              <div className="flex items-center space-x-2 hover:text-[#1d9bf0] cursor-pointer transition-colors group">
+            <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3 border-y border-gray-800 mb-4 text-[#71767b]">
+              <div className="flex min-w-0 items-center space-x-2 hover:text-[#1d9bf0] cursor-pointer transition-colors group">
                 <div className="p-2 rounded-full group-hover:bg-[#1d9bf0]/10 transition-colors">
                   <MessageCircle className="w-5 h-5" />
                 </div>
-                <span className="text-sm">Discuss</span>
+                <span className="text-sm whitespace-nowrap">Discuss</span>
               </div>
-              <div className="flex items-center space-x-2 hover:text-[#00ba7c] cursor-pointer transition-colors group">
+              <div className="flex min-w-0 items-center space-x-2 hover:text-[#00ba7c] cursor-pointer transition-colors group">
                 <div className="p-2 rounded-full group-hover:bg-[#00ba7c]/10 transition-colors">
                   <Repeat2 className="w-5 h-5" />
                 </div>
-                <span className="text-sm">Revise</span>
+                <span className="text-sm whitespace-nowrap">Revise</span>
               </div>
-              <div className="p-2 rounded-full hover:bg-[#f91880]/10 transition-colors">
+              <div className="rounded-full hover:bg-[#f91880]/10 transition-colors">
                 <LikeButton
                   liked={isLiked}
                   burstVisible={showLikeBurst}
@@ -440,8 +440,8 @@ export default function PublicProposalView({
                   label="Approve"
                 />
               </div>
-              <div className="flex items-center space-x-1">
-                <div className="p-2 rounded-full hover:bg-[#1d9bf0]/10 hover:text-[#1d9bf0] cursor-pointer transition-colors">
+              <div className="flex min-w-0 items-center space-x-1">
+                <div className="p-2 rounded-full hover:bg-[#1d9bf0]/10 hover:text-[#1d9bf0] cursor-pointer transition-colors flex-shrink-0">
                   <Bookmark className="w-5 h-5" />
                 </div>
               </div>
@@ -458,7 +458,15 @@ export default function PublicProposalView({
                   <span className="text-[#71767b] text-sm">@nerdconf_ar · 1m</span>
                 </div>
                 <p className="text-[#e7e9ea] mt-1">
-                  Next steps: If you're happy with this proposal, just reply to the email with your thoughts. We'll then prepare the MSA and SOW to get started. Excited to partner with you! 🚀
+                  Stay nerd, stay cool. Let&apos;s talk{' '}
+                  <a
+                    href="https://nerdconf.com/meet"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-[#8ecdfc] underline decoration-[#1d9bf0]/55 underline-offset-[0.18em] bg-[#1d9bf0]/12 px-1 py-0.5 rounded-md hover:bg-[#1d9bf0]/20 hover:text-[#c7e8ff] hover:decoration-[#63b3ff]/85"
+                  >
+                    nerdconf.com/meet
+                  </a>
                 </p>
                 <div className="flex items-center space-x-6 mt-3 text-[#71767b]">
                   <div className="flex items-center space-x-2 hover:text-[#1d9bf0] cursor-pointer group">

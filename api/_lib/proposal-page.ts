@@ -434,7 +434,7 @@ export function renderProposalPage(proposal: ProposalSnapshot, origin: string) {
       name: 'NERDCONF',
       handleMeta: '@nerdconf_ar · 1m',
       bodyHtml:
-        "Next steps: If you're happy with this proposal, just reply to the email with your thoughts. We'll then prepare the MSA and SOW to get started. Excited to partner with you! 🚀",
+        "Stay nerd, stay cool. Let's talk <a href=\"https://nerdconf.com/meet\" target=\"_blank\" rel=\"noreferrer\">nerdconf.com/meet</a>",
       metricsHtml: [
         threadMetric({icon: 'message', tone: 'blue'}),
         threadMetric({icon: 'repeat', tone: 'green'}),
@@ -820,13 +820,18 @@ export function renderProposalPage(proposal: ProposalSnapshot, origin: string) {
         justify-content: space-between;
         align-items: center;
         gap: 16px;
+        flex-wrap: wrap;
         padding: 12px 16px;
         border-top: 1px solid var(--border);
         border-bottom: 1px solid var(--border);
         margin: 16px -16px 0;
         color: var(--muted);
       }
-      .reply-band .action-button { font-size: 14px; }
+      .reply-band .action-button {
+        font-size: 14px;
+        white-space: nowrap;
+        flex: 0 0 auto;
+      }
       .thread {
         margin: 0 -16px;
         padding: 16px 16px 0;
@@ -1014,11 +1019,11 @@ export function renderProposalPage(proposal: ProposalSnapshot, origin: string) {
       @media (max-width: 640px) {
         .metrics,
         .reply-band {
-          flex-direction: column;
-          align-items: flex-start;
+          justify-content: flex-start;
         }
         .metrics-left,
-        .metrics-right {
+        .metrics-right,
+        .reply-band {
           flex-wrap: wrap;
         }
       }
